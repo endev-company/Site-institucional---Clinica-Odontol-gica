@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumina Odontologia </title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body>
+    <div id="loader" class="loader">
+        <div class="loader__spinner"></div>
+        <h2 class="loader__text">Lumina</h2>
+    </div>
+
+    <div id="scroll-progress" class="scroll-progress"></div>
+
+    <header class="header" id="header">
+        <div class="header__container container">
+            <a href="#" class="header__logo" data-route="home">
+                <i class="ph ph-tooth"></i> Lumina
+            </a>
+            
+            <nav class="header__nav" aria-label="Navegação Principal">
+                <ul class="header__menu">
+                    <li><a href="#" class="header__link active" data-route="home">Início</a></li>
+                    <li><a href="#" class="header__link" data-route="sobre">Sobre Nós</a></li>
+                    <li><a href="#" class="header__link" data-route="tratamentos">Tratamentos</a></li>
+                    <li><a href="#" class="header__link" data-route="galeria">Galeria</a></li>
+                    <li><a href="#" class="header__link" data-route="contato">Contato</a></li>
+                </ul>
+            </nav>
+
+            <div class="header__actions">
+                <button id="theme-toggle" class="btn-icon" aria-label="Alternar Tema">
+                    <i class="ph ph-moon"></i>
+                </button>
+                <a href="#" class="btn btn--primary" data-route="contato">Agendar Consulta</a>
+                <button id="mobile-menu-btn" class="btn-icon mobile-only" aria-label="Menu">
+                    <i class="ph ph-list"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main id="app-root"></main>
+
+    <footer class="footer">
+        <div class="footer__container container">
+            <div class="footer__brand">
+                <h3><i class="ph ph-tooth"></i> Lumina</h3>
+                <p>Odontologia premium com atendimento humanizado e tecnologia de ponta.</p>
+            </div>
+            <div class="footer__links">
+                <h4>Acesso Rápido</h4>
+                <ul>
+                    <li><a href="#" data-route="tratamentos">Tratamentos</a></li>
+                    <li><a href="#" data-route="sobre">Nossa Equipe</a></li>
+                    <li><a href="#" data-route="contato">Agendamento</a></li>
+                </ul>
+            </div>
+            <div class="footer__contact">
+                <h4>Contato</h4>
+                <p><i class="ph ph-whatsapp-logo"></i> (11) 99999-9999</p>
+                <p><i class="ph ph-envelope"></i> contato@luminaodonto.com.br</p>
+                <p><i class="ph ph-map-pin"></i> Av. Paulista, 1000 - São Paulo, SP</p>
+            </div>
+        </div>
+        <div class="footer__bottom">
+            <p>&copy; 2026 Lumina Odontologia</p>
+        </div>
+    </footer>
+
+    <button id="back-to-top" class="back-to-top" aria-label="Voltar ao topo">
+        <i class="ph ph-caret-up"></i>
+    </button>
+
+    <script src="app.js"></script>
+</body>
+</html>
